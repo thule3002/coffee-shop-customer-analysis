@@ -1,0 +1,5 @@
+visit_band,customers,avg_spend_per_visit,avg_monthly_spend,total_monthly_spend,share_of_revenue_pct
+0-2,48,12.62,20.14,966.83,1.4
+3-5,403,11.87,50.08,20180.84,28.2
+6-8,417,12.29,83.52,34827.08,48.7
+9+,132,12.02,118.08,15586.67,21.8

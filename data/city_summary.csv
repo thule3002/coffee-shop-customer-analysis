@@ -1,0 +1,9 @@
+city,customers,avg_age,avg_spend_per_visit,avg_visits_per_month,avg_monthly_spend,total_monthly_spend
+Los Angeles,128,43.76,12.16,6.27,75.63,9680.05
+Boston,124,43.48,12.16,6.14,75.49,9360.99
+San Francisco,134,44.94,12.26,6.07,74.64,10001.47
+Denver,117,44.85,12.26,5.96,73.54,8603.85
+Chicago,112,45.26,11.86,5.95,70.91,7942.09
+Seattle,137,42.74,12.19,5.66,69.25,9487.08
+Austin,125,43.67,12.04,5.6,66.59,8324.12
+New York,123,42.07,11.84,5.65,66.36,8161.77
